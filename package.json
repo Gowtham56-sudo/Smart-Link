@@ -1,0 +1,32 @@
+{
+  "name": "aura-home---smart-home-automation",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "firebase": "^12.1.0",
+    "@react-navigation/native": "^7.1.17",
+    "@react-navigation/native-stack": "^7.3.24",
+    "@react-navigation/bottom-tabs": "^7.4.5",
+    "@google/genai": "^1.13.0",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "react-native-svg": "^15.12.1",
+    "react-native": "^0.80.2",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-safe-area-context": "^5.6.0",
+    "expo-auth-session": "^6.2.1",
+    "expo-web-browser": "^14.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

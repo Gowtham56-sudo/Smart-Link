@@ -1,0 +1,5 @@
+{
+  "name": "Aura Home - Smart Home Automation",
+  "description": "A modern smart home automation app to control and monitor devices across multiple homes and rooms, featuring real-time controls, voltage monitoring, and a clean, intuitive interface.",
+  "requestFramePermissions": []
+}
